@@ -14,10 +14,10 @@ infdb-import:
     scope:  # AGS (Amtlicher Gemeindeschlüssel)
         # - "09162000"  # Munich (BY)
         # - "09780139"  # Sonthofen (BY)
-        - "05119000" # Oberhausen (NRW)
+        # - "05119000" # Oberhausen (NRW)
         # - "05117000" # Dümpten (NRW)
         # - "05158012" # Heiligenhausen (NRW)
-        - "09185149" # Neuburg a. d. Donau (BY)
+        - "05374040" # Reichshof (NRW)
         # - "09%" # Bavaria (BY)
         # - "05%" # North Rhine-Westphalia (NRW)
     multiproccesing: 
@@ -100,7 +100,7 @@ infdb-import:
             srid: 25832
             # pgosm-flex import parameters:
             region: europe/germany
-            subregion: bayern
+            subregion: nordrhein-westfalen
             layerset: everything     # 'everything' = all OSM layers (45 tables)
             ram: 8                   # GB of RAM for osm2pgsql tuning
         lod2:
